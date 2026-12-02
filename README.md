@@ -1,36 +1,20 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app).
+GPU (Graphics Processing Unit)
+A GPU is a special processor inside your computer designed to handle images, videos, and graphics very quickly.
 
-## Getting Started
 
-First, run the development server:
+GPU (Graphics card) 
+ General tasks : Graphics, gaming, video editing, AI 
+ Cores : Many (thousands of small cores) 
+ Best for : Doing many simple tasks at the same time 
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+ Common uses:
+- Gaming – rendering 3D graphics smoothly
+- Video editing – rendering and exporting faster
+- AI / Machine learning – training models quickly
+- Mining cryptocurrency (in the past)
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+ Examples of GPUs:
+- NVIDIA – GeForce RTX series
+- AMD – Radeon series
+- Intel – integrated graphics (built into CPU)
 
-You can start editing the page by modifying `app/page.js`. The page auto-updates as you edit the file.
-
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
-
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
