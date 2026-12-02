@@ -13,7 +13,7 @@ const experiences = [
     company: "Meetech Labs",
     division: "Full Stack Development",
     title: "Full Stack Developer",
-    type: "Jan 2026 – Mar 2026",
+    type: "Jan 2025 – Feb 2026",
     location: "Remote / Hybrid",
     responsibilities: [
       "Built [module/feature] of a SaaS project-management dashboard using Next.js, Prisma ORM and MongoDB.",
